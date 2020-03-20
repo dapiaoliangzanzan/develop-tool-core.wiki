@@ -1,0 +1,1 @@
+mybatis-tool-core 没有删除、修改操作
